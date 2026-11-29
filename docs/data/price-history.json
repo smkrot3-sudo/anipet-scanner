@@ -1,6 +1,103 @@
 {
   "runs": [
     {
+      "date": "2026-11-29",
+      "updatedAt": "29.11.2026, 15:55",
+      "count": 9,
+      "changes": [
+        {
+          "barcode": "3016505926254",
+          "title": "O&B היפואלרגני מקלות טונה 80 גרם",
+          "variant": "",
+          "oldPrice": "19.00",
+          "newPrice": "22.00",
+          "diff": "3.00",
+          "direction": "up",
+          "url": "https://www.anipet.co.il/products/o-b-היפואלרגני-מקלות-טונה-80-גרם"
+        },
+        {
+          "barcode": "3016505925882",
+          "title": "O&B היפואלרגני מקלות צבי 80 גרם",
+          "variant": "",
+          "oldPrice": "19.00",
+          "newPrice": "22.00",
+          "diff": "3.00",
+          "direction": "up",
+          "url": "https://www.anipet.co.il/products/o-b-היפואלרגני-מקלות-צבי-80-גרם"
+        },
+        {
+          "barcode": "3016505925400",
+          "title": "O&B היפואלרגני מקלות סלמון 80 גרם",
+          "variant": "",
+          "oldPrice": "19.00",
+          "newPrice": "22.00",
+          "diff": "3.00",
+          "direction": "up",
+          "url": "https://www.anipet.co.il/products/o-b-היפואלרגני-מקלות-סלמון-80-גרם"
+        },
+        {
+          "barcode": "3016505925950",
+          "title": "O&B היפואלרגני מיני מטבעות סלמון משויש 80 גרם",
+          "variant": "",
+          "oldPrice": "19.00",
+          "newPrice": "22.00",
+          "diff": "3.00",
+          "direction": "up",
+          "url": "https://www.anipet.co.il/products/o-b-היפואלרגני-מיני-מטבעות-סלמון-משויש-80-גרם"
+        },
+        {
+          "barcode": "3016505926568",
+          "title": "O&B היפואלרגני  נגיסי צבי משויש 80 גרם",
+          "variant": "",
+          "oldPrice": "19.00",
+          "newPrice": "22.00",
+          "diff": "3.00",
+          "direction": "up",
+          "url": "https://www.anipet.co.il/products/o-b-היפואלרגני-נגיסי-צבי-משויש-80-גרם"
+        },
+        {
+          "barcode": "3016505925196",
+          "title": "O&B היפואלרגני קוביות ברווז עם סיבי בשר 80 גרם",
+          "variant": "",
+          "oldPrice": "19.00",
+          "newPrice": "22.00",
+          "diff": "3.00",
+          "direction": "up",
+          "url": "https://www.anipet.co.il/products/o-b-היפואלרגני-קוביות-ברווז-עם-סיבי-בשר-80-גרם"
+        },
+        {
+          "barcode": "3016505925578",
+          "title": "O&B היפואלרגני פרוסות סלמון משוייש 80 גרם",
+          "variant": "",
+          "oldPrice": "19.00",
+          "newPrice": "22.00",
+          "diff": "3.00",
+          "direction": "up",
+          "url": "https://www.anipet.co.il/products/o-b-היפואלרגני-פרוסות-סלמון-משוייש-80-גרם"
+        },
+        {
+          "barcode": "3016505927244",
+          "title": "O&B היפואלרגני אוזני ארנב במילוי ברווז 80 גרם",
+          "variant": "",
+          "oldPrice": "19.00",
+          "newPrice": "22.00",
+          "diff": "3.00",
+          "direction": "up",
+          "url": "https://www.anipet.co.il/products/o-b-היפואלרגני-אוזני-ארנב-במילוי-ברווז-80-גרם"
+        },
+        {
+          "barcode": "3016505926704",
+          "title": "O&B היפואלרגני מקל עור עטוף ברווז משויש 80 גרם",
+          "variant": "",
+          "oldPrice": "19.00",
+          "newPrice": "22.00",
+          "diff": "3.00",
+          "direction": "up",
+          "url": "https://www.anipet.co.il/products/o-b-היפואלרגני-מקל-עור-עטוף-ברווז-משויש-80-גרם"
+        }
+      ]
+    },
+    {
       "date": "2026-11-15",
       "updatedAt": "15.11.2026, 14:26",
       "count": 2,
